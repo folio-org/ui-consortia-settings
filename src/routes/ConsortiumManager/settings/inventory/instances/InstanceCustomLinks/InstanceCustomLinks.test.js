@@ -77,10 +77,13 @@ wrapConsortiaControlledVocabularyDescribe({ entries })('InstanceCustomLinks', ({
     });
   });
 
-  it('should render the show field as an icon only for links that are shown', async () => {
+  it('should render the show field as checked checkbox for links that are shown, unchecked for links that are hidden', async () => {
     renderInstanceCustomLinks();
 
-    expect(await screen.findAllByTestId('formatter-column-show')).toHaveLength(1);
+    const checkboxes = await screen.findAllByTestId('formatter-column-show');
+
+    expect(checkboxes[0]).toBeChecked();
+    expect(checkboxes[1]).not.toBeChecked();
   });
 
   it('should request the count of central tenant instance custom links', () => {

@@ -3,7 +3,7 @@ import { FormattedMessage, useIntl } from 'react-intl';
 import { Field } from 'react-final-form';
 import { useHistory } from 'react-router-dom';
 
-import { Checkbox, Icon, Layer, Paneset } from '@folio/stripes/components';
+import { Checkbox, Layer, Paneset } from '@folio/stripes/components';
 import {
   getControlledVocabTranslations,
   validateCustomLink,
@@ -41,7 +41,10 @@ const COLUMN_WIDTHS = {
   linkText: '12%',
   link: '20%',
   show: '5%',
+  source: '10%',
   lastUpdated: '12%',
+  shared: '12%',
+  actions: '17%',
 };
 const UNIQUE_FIELDS = [FIELDS_MAP.name, FIELDS_MAP.linkText, FIELDS_MAP.link];
 const READONLY_FIELDS = [FIELDS_MAP.source];
@@ -56,12 +59,14 @@ const LINK_ITEM_TEMPLATE = { ...DEFAULT_ITEM_TEMPLATE, [FIELDS_MAP.show]: true }
 
 const getFormatter = (intl) => ({
   [FIELDS_MAP.show]: ({ show }) => (
-    show ?
-      <div className={css.showField} data-testid="formatter-column-show">
-        <Icon icon="check-circle" aria-label={intl.formatMessage({ id: 'ui-inventory.show' })} />
-      </div>
-      :
-      null
+    <div className={css.showField}>
+      <Checkbox
+        data-testid="formatter-column-show"
+        checked={show}
+        disabled
+        aria-label={intl.formatMessage({ id: 'ui-inventory.show' })}
+      />
+    </div>
   ),
 });
 
