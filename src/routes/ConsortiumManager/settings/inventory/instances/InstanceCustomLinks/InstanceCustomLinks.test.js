@@ -81,6 +81,7 @@ wrapConsortiaControlledVocabularyDescribe({ entries })('InstanceCustomLinks', ({
     renderInstanceCustomLinks();
 
     const checkboxes = await screen.findAllByTestId('formatter-column-show');
+
     expect(checkboxes[0]).toBeChecked();
     expect(checkboxes[1]).not.toBeChecked();
   });
