@@ -5,6 +5,7 @@
 * [UICONSET-248](https://folio-org.atlassian.net/browse/UICONSET-248) Add Inventory instance custom links to Consortium Manager.
 * [UICONSET-249](https://folio-org.atlassian.net/browse/UICONSET-249) Fix reports for shared item activity missing names for unselected members.
 * [UICONSET-251](https://folio-org.atlassian.net/browse/UICONSET-251) Add `id` and `defaultWidth="fill"` to role listing pane".
+* [UICONSET-250](https://folio-org.atlassian.net/browse/UICONSET-250) Properly align buttons for custom links.
 
 ## [3.1.0](https://github.com/folio-org/ui-consortia-settings/tree/v3.1.0) (2026-04-17)
 [Full Changelog](https://github.com/folio-org/ui-consortia-settings/compare/v3.0.0...v3.1.0)
