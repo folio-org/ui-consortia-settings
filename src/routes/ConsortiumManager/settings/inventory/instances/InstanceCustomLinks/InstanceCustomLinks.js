@@ -41,7 +41,10 @@ const COLUMN_WIDTHS = {
   linkText: '12%',
   link: '20%',
   show: '5%',
+  source: '10%',
   lastUpdated: '12%',
+  shared: '12%',
+  actions: '17%',
 };
 const UNIQUE_FIELDS = [FIELDS_MAP.name, FIELDS_MAP.linkText, FIELDS_MAP.link];
 const READONLY_FIELDS = [FIELDS_MAP.source];
